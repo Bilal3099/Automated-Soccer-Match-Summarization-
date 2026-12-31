@@ -1,0 +1,9 @@
+model,metric,mean,ci95_half_width
+T5-small,rouge1,0.095323,0.064094
+T5-small,rouge2,0.024718,0.016496
+T5-small,rougeL,0.057565,0.041915
+T5-small,bleu,0.015680,0.049763
+BART-base,rouge1,0.097836,0.014687
+BART-base,rouge2,0.029879,0.004697
+BART-base,rougeL,0.076647,0.006013
+BART-base,bleu,0.000670,0.000405

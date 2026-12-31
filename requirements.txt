@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+torch
+transformers
+datasets
+evaluate
+accelerate
+sentencepiece
+rouge-score
+sacrebleu
+jupyter
